@@ -1,0 +1,1 @@
+# game-bilanganberpangkat8smp
